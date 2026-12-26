@@ -153,17 +153,23 @@
   </tr>
   <tr>
    
+   
+<table>
+  <tr>
     <td width="100%">
       <h3>3. Calculator Web Application</h3>
       <p>
-        A clean, interactive calculator web application built with core frontend technologies to strengthen web fundamentals.
+        A clean and interactive calculator web application built using HTML, CSS, and JavaScript to strengthen frontend development fundamentals.
       </p>
       <p>
-        <img src="https://img.shields.io/badge/HTML-D63384?style=flat-square&amp;labelColor=141418" alt="HTML" />
-        <img src="https://img.shields.io/badge/CSS-FF69B4?style=flat-square&amp;labelColor=141418" alt="CSS" />
-        <img src="https://img.shields.io/badge/JavaScript-EF93C4?style=flat-square&amp;labelColor=141418" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/HTML-D63384?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML" />
+        <img src="https://img.shields.io/badge/CSS-FF69B4?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS" />
+        <img src="https://img.shields.io/badge/JavaScript-EF93C4?style=flat-square&amp;logo=javascript&amp;logoColor=white" alt="JavaScript" />
       </p>
     </td>
+  </tr>
+</table>
+
   </tr>
 </table>
 
