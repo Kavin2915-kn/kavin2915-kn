@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" width="420" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">AI Developer Profile Card (Dark Theme)</title>
+  <desc id="desc">Stylized dark-mode illustration showing a Python profile snippet and floating AI and Data Science topic pills.</desc>
+  <defs>
+    <linearGradient id="card-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E0C14"/>
+      <stop offset="100%" stop-color="#170E19"/>
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="52%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#FF69B4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0E0C14" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#F8BBD0" fill-opacity="0.12"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .orbit { transform-origin: 210px 200px; animation: spin 42s linear infinite; }
+      .float-a { animation: floatY 4.4s ease-in-out infinite; }
+      .float-b { animation: floatY 5.1s ease-in-out infinite reverse; }
+      .blink { animation: cursorBlink 1.1s steps(2, start) infinite; }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+      @keyframes cursorBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="418" height="418" rx="24" fill="url(#card-bg-dark)"/>
+  <rect x="1" y="1" width="418" height="418" rx="24" fill="url(#grid-dark)"/>
+  <rect x="1" y="1" width="418" height="418" rx="24" fill="url(#glow-dark)"/>
+  <rect x="1" y="1" width="418" height="418" rx="24" fill="none" stroke="#EF93C4" stroke-opacity="0.34" stroke-width="1.4"/>
+
+  <circle cx="210" cy="200" r="146" fill="none" stroke="#FF69B4" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="5 9" class="orbit"/>
+  <circle cx="210" cy="200" r="118" fill="none" stroke="#F8BBD0" stroke-opacity="0.12" stroke-width="1"/>
+
+  <g>
+    <rect x="40" y="98" width="340" height="206" rx="16" fill="#0D1117" stroke="#FF69B4" stroke-opacity="0.48" stroke-width="1.3"/>
+    <path d="M40 114 a16 16 0 0 1 16 -16 h308 a16 16 0 0 1 16 16 v24 h-340 z" fill="#18121E"/>
+    <line x1="40" y1="138" x2="380" y2="138" stroke="#3B2332" stroke-width="1"/>
+
+    <circle cx="62" cy="118" r="4.5" fill="#FF69B4"/>
+    <circle cx="78" cy="118" r="4.5" fill="#EF93C4"/>
+    <circle cx="94" cy="118" r="4.5" fill="#F8BBD0"/>
+    <text x="114" y="122" fill="#E5D5DF" font-size="11.5" font-weight="500" class="mono">kavin_profile.py</text>
+
+    <g font-size="12.2" class="mono">
+      <text x="60" y="164"><tspan fill="#FF69B4">role</tspan><tspan fill="#A794A0"> = </tspan><tspan fill="#F8BBD0">"AI &amp; DS Student"</tspan></text>
+      <text x="60" y="186"><tspan fill="#FF69B4">goal</tspan><tspan fill="#A794A0"> = </tspan><tspan fill="#F8BBD0">"AI / ML Engineer"</tspan></text>
+      <text x="60" y="208"><tspan fill="#FF69B4">focus</tspan><tspan fill="#A794A0"> = [</tspan></text>
+      <text x="86" y="229"><tspan fill="#FDEAF2">"ML"</tspan><tspan fill="#A794A0">, </tspan><tspan fill="#FDEAF2">"Deep Learning"</tspan><tspan fill="#A794A0">,</tspan></text>
+      <text x="86" y="250"><tspan fill="#FDEAF2">"GenAI"</tspan><tspan fill="#A794A0">, </tspan><tspan fill="#FDEAF2">"Web Dev"</tspan></text>
+      <text x="60" y="271"><tspan fill="#A794A0">]</tspan></text>
+      <text x="60" y="291"><tspan fill="#EF93C4">status</tspan><tspan fill="#A794A0"> = </tspan><tspan fill="#FFFFFF">"Building &amp; learning"</tspan></text>
+      <rect x="266" y="280" width="7" height="14" rx="1.5" fill="#FF69B4" class="blink"/>
+    </g>
+  </g>
+
+  <g class="float-a">
+    <rect x="40" y="38" width="90" height="32" rx="16" fill="#1C1220" stroke="#FF69B4" stroke-opacity="0.55" stroke-width="1.1"/>
+    <circle cx="58" cy="54" r="3.5" fill="#FF69B4"/>
+    <text x="70" y="58" fill="#F9F4F7" font-size="11.5" font-weight="600" class="sans">AI &amp; DS</text>
+  </g>
+
+  <g class="float-b">
+    <rect x="264" y="46" width="116" height="32" rx="16" fill="#1C1220" stroke="#EF93C4" stroke-opacity="0.5" stroke-width="1.1"/>
+    <circle cx="282" cy="62" r="3.5" fill="#EF93C4"/>
+    <text x="294" y="66" fill="#FDEAF2" font-size="11.5" font-weight="600" class="sans">ML &amp; GenAI</text>
+  </g>
+
+  <g class="float-b">
+    <rect x="40" y="336" width="136" height="34" rx="17" fill="#1C1220" stroke="#F8BBD0" stroke-opacity="0.45" stroke-width="1.1"/>
+    <circle cx="58" cy="353" r="3.5" fill="#F8BBD0"/>
+    <text x="70" y="357" fill="#F9F4F7" font-size="11.5" font-weight="600" class="sans">Python · FastAPI</text>
+  </g>
+
+  <g class="float-a">
+    <rect x="248" y="346" width="132" height="34" rx="17" fill="#FF69B4" fill-opacity="0.16" stroke="#FF69B4" stroke-opacity="0.6" stroke-width="1.1"/>
+    <circle cx="266" cy="363" r="3.5" fill="#FF69B4"/>
+    <text x="278" y="367" fill="#FFFFFF" font-size="11.5" font-weight="600" class="sans">Tiruppur, India</text>
+  </g>
+</svg>
