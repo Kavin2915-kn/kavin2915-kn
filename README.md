@@ -152,23 +152,7 @@
     </td>
   </tr>
   <tr>
-    <td width="100%">
-      <h3>2. TrustGuard AI</h3>
-      <p>
-        An AI-based security and prompt injection detection project aimed at identifying adversarial prompts and helping protect LLM-powered applications.
-      </p>
-      <ul>
-        <li><strong>Architecture:</strong> Built with <strong>Python</strong> and <strong>FastAPI</strong> for clean, modular API-based prompt inspection.</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Python-FF69B4?style=flat-square&amp;labelColor=141418" alt="Python" />
-        <img src="https://img.shields.io/badge/FastAPI-EF93C4?style=flat-square&amp;labelColor=141418" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/AI%20Security-D63384?style=flat-square&amp;labelColor=141418" alt="AI Security" />
-        <img src="https://img.shields.io/badge/Prompt%20Injection%20Detection-F8BBD0?style=flat-square&amp;labelColor=141418" alt="Prompt Injection Detection" />
-      </p>
-    </td>
-  </tr>
-  <tr>
+   
     <td width="100%">
       <h3>3. Calculator Web Application</h3>
       <p>
